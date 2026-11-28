@@ -1,3 +1,7 @@
+// Test helpers outside #[test] fns are not covered by clippy.toml's
+// allow-unwrap-in-tests.
+#![allow(clippy::unwrap_used)]
+
 //! Protocol-level `prompts/list`/`prompts/get` integration tests, kept
 //! deliberately separate from `src/core/mcp_server.rs`'s own
 //! `#[cfg(test)] mod tests` (which stays scoped to `search`/`get`/`call`).
