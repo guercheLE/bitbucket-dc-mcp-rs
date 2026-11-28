@@ -551,7 +551,7 @@ checksum = "cb2907cc03d08cdb1c6724ad0670ce67c4a71e1c45a6d7635224011714cfc4b1"
 
 [[package]]
 name = "bitbucket-dc-mcp"
-version = "0.7.8"
+version = "0.8.0"
 dependencies = [
  "aes-gcm",
  "anyhow",
